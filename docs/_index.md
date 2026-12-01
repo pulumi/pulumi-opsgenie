@@ -29,20 +29,13 @@ If you encounter any problems you can contact us via Github
 Use the navigation to the left to read about the available resources.
 ## Example Usage
 
-{{< chooser language "typescript,python,go,csharp,java,yaml,hcl" >}}
-{{% choosable language typescript %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: nodejs
-config:
-    opsgenie:apiKey:
-        value: key
-    opsgenie:apiUrl:
-        value: api.eu.opsgenie.com
-
+```bash
+pulumi config set opsgenie:apiKey key
+pulumi config set opsgenie:apiUrl api.eu.opsgenie.com
 ```
 
+{{< chooser language "typescript,python,go,csharp,java,yaml,hcl" >}}
+{{% choosable language typescript %}}
 ```typescript
 import * as pulumi from "@pulumi/pulumi";
 import * as opsgenie from "@pulumi/opsgenie";
@@ -53,18 +46,6 @@ const test = new opsgenie.User("test", {});
 
 {{% /choosable %}}
 {{% choosable language python %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: python
-config:
-    opsgenie:apiKey:
-        value: key
-    opsgenie:apiUrl:
-        value: api.eu.opsgenie.com
-
-```
-
 ```python
 import pulumi
 import pulumi_opsgenie as opsgenie
@@ -75,18 +56,6 @@ test = opsgenie.User("test")
 
 {{% /choosable %}}
 {{% choosable language csharp %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: dotnet
-config:
-    opsgenie:apiKey:
-        value: key
-    opsgenie:apiUrl:
-        value: api.eu.opsgenie.com
-
-```
-
 ```csharp
 using System.Collections.Generic;
 using System.Linq;
@@ -104,18 +73,6 @@ return await Deployment.RunAsync(() =>
 
 {{% /choosable %}}
 {{% choosable language go %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: go
-config:
-    opsgenie:apiKey:
-        value: key
-    opsgenie:apiUrl:
-        value: api.eu.opsgenie.com
-
-```
-
 ```go
 package main
 
@@ -139,18 +96,6 @@ func main() {
 {{% /choosable %}}
 {{% choosable language yaml %}}
 ```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: yaml
-config:
-    opsgenie:apiKey:
-        value: key
-    opsgenie:apiUrl:
-        value: api.eu.opsgenie.com
-
-```
-
-```yaml
 resources:
   # Create a user
   test:
@@ -159,18 +104,6 @@ resources:
 
 {{% /choosable %}}
 {{% choosable language java %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: java
-config:
-    opsgenie:apiKey:
-        value: key
-    opsgenie:apiUrl:
-        value: api.eu.opsgenie.com
-
-```
-
 ```java
 package generated_program;
 
