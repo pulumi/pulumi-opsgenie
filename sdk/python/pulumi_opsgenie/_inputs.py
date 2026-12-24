@@ -5543,18 +5543,18 @@ class UserUserAddressArgs:
 
 
 class GetEscalationRepeatArgsDict(TypedDict):
-    close_alert_after_all: NotRequired[_builtins.bool]
-    count: NotRequired[_builtins.int]
-    reset_recipient_states: NotRequired[_builtins.bool]
-    wait_interval: NotRequired[_builtins.int]
+    close_alert_after_all: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
+    count: NotRequired[pulumi.Input[Optional[_builtins.int]]]
+    reset_recipient_states: NotRequired[pulumi.Input[Optional[_builtins.bool]]]
+    wait_interval: NotRequired[pulumi.Input[Optional[_builtins.int]]]
 
 @pulumi.input_type
 class GetEscalationRepeatArgs:
     def __init__(__self__, *,
-                 close_alert_after_all: Optional[_builtins.bool] = None,
-                 count: Optional[_builtins.int] = None,
-                 reset_recipient_states: Optional[_builtins.bool] = None,
-                 wait_interval: Optional[_builtins.int] = None):
+                 close_alert_after_all: pulumi.Input[Optional[_builtins.bool]] = None,
+                 count: pulumi.Input[Optional[_builtins.int]] = None,
+                 reset_recipient_states: pulumi.Input[Optional[_builtins.bool]] = None,
+                 wait_interval: pulumi.Input[Optional[_builtins.int]] = None):
         if close_alert_after_all is not None:
             pulumi.set(__self__, "close_alert_after_all", close_alert_after_all)
         if count is not None:
@@ -5566,54 +5566,54 @@ class GetEscalationRepeatArgs:
 
     @_builtins.property
     @pulumi.getter(name="closeAlertAfterAll")
-    def close_alert_after_all(self) -> Optional[_builtins.bool]:
+    def close_alert_after_all(self) -> pulumi.Input[Optional[_builtins.bool]]:
         return pulumi.get(self, "close_alert_after_all")
 
     @close_alert_after_all.setter
-    def close_alert_after_all(self, value: Optional[_builtins.bool]):
+    def close_alert_after_all(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "close_alert_after_all", value)
 
     @_builtins.property
     @pulumi.getter
-    def count(self) -> Optional[_builtins.int]:
+    def count(self) -> pulumi.Input[Optional[_builtins.int]]:
         return pulumi.get(self, "count")
 
     @count.setter
-    def count(self, value: Optional[_builtins.int]):
+    def count(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "count", value)
 
     @_builtins.property
     @pulumi.getter(name="resetRecipientStates")
-    def reset_recipient_states(self) -> Optional[_builtins.bool]:
+    def reset_recipient_states(self) -> pulumi.Input[Optional[_builtins.bool]]:
         return pulumi.get(self, "reset_recipient_states")
 
     @reset_recipient_states.setter
-    def reset_recipient_states(self, value: Optional[_builtins.bool]):
+    def reset_recipient_states(self, value: pulumi.Input[Optional[_builtins.bool]]):
         pulumi.set(self, "reset_recipient_states", value)
 
     @_builtins.property
     @pulumi.getter(name="waitInterval")
-    def wait_interval(self) -> Optional[_builtins.int]:
+    def wait_interval(self) -> pulumi.Input[Optional[_builtins.int]]:
         return pulumi.get(self, "wait_interval")
 
     @wait_interval.setter
-    def wait_interval(self, value: Optional[_builtins.int]):
+    def wait_interval(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "wait_interval", value)
 
 
 class GetEscalationRuleArgsDict(TypedDict):
-    condition: _builtins.str
-    delay: _builtins.int
-    notify_type: _builtins.str
-    recipients: Sequence['GetEscalationRuleRecipientArgsDict']
+    condition: pulumi.Input[_builtins.str]
+    delay: pulumi.Input[_builtins.int]
+    notify_type: pulumi.Input[_builtins.str]
+    recipients: pulumi.Input[Sequence[pulumi.Input['GetEscalationRuleRecipientArgsDict']]]
 
 @pulumi.input_type
 class GetEscalationRuleArgs:
     def __init__(__self__, *,
-                 condition: _builtins.str,
-                 delay: _builtins.int,
-                 notify_type: _builtins.str,
-                 recipients: Sequence['GetEscalationRuleRecipientArgs']):
+                 condition: pulumi.Input[_builtins.str],
+                 delay: pulumi.Input[_builtins.int],
+                 notify_type: pulumi.Input[_builtins.str],
+                 recipients: pulumi.Input[Sequence[pulumi.Input['GetEscalationRuleRecipientArgs']]]):
         pulumi.set(__self__, "condition", condition)
         pulumi.set(__self__, "delay", delay)
         pulumi.set(__self__, "notify_type", notify_type)
@@ -5621,55 +5621,55 @@ class GetEscalationRuleArgs:
 
     @_builtins.property
     @pulumi.getter
-    def condition(self) -> _builtins.str:
+    def condition(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "condition")
 
     @condition.setter
-    def condition(self, value: _builtins.str):
+    def condition(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "condition", value)
 
     @_builtins.property
     @pulumi.getter
-    def delay(self) -> _builtins.int:
+    def delay(self) -> pulumi.Input[_builtins.int]:
         return pulumi.get(self, "delay")
 
     @delay.setter
-    def delay(self, value: _builtins.int):
+    def delay(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "delay", value)
 
     @_builtins.property
     @pulumi.getter(name="notifyType")
-    def notify_type(self) -> _builtins.str:
+    def notify_type(self) -> pulumi.Input[_builtins.str]:
         return pulumi.get(self, "notify_type")
 
     @notify_type.setter
-    def notify_type(self, value: _builtins.str):
+    def notify_type(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "notify_type", value)
 
     @_builtins.property
     @pulumi.getter
-    def recipients(self) -> Sequence['GetEscalationRuleRecipientArgs']:
+    def recipients(self) -> pulumi.Input[Sequence[pulumi.Input['GetEscalationRuleRecipientArgs']]]:
         return pulumi.get(self, "recipients")
 
     @recipients.setter
-    def recipients(self, value: Sequence['GetEscalationRuleRecipientArgs']):
+    def recipients(self, value: pulumi.Input[Sequence[pulumi.Input['GetEscalationRuleRecipientArgs']]]):
         pulumi.set(self, "recipients", value)
 
 
 class GetEscalationRuleRecipientArgsDict(TypedDict):
-    id: NotRequired[_builtins.str]
+    id: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The ID of the Opsgenie Escalation.
     """
-    type: NotRequired[_builtins.str]
+    type: NotRequired[pulumi.Input[Optional[_builtins.str]]]
 
 @pulumi.input_type
 class GetEscalationRuleRecipientArgs:
     def __init__(__self__, *,
-                 id: Optional[_builtins.str] = None,
-                 type: Optional[_builtins.str] = None):
+                 id: pulumi.Input[Optional[_builtins.str]] = None,
+                 type: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str id: The ID of the Opsgenie Escalation.
+        :param pulumi.Input[_builtins.str] id: The ID of the Opsgenie Escalation.
         """
         if id is not None:
             pulumi.set(__self__, "id", id)
@@ -5678,42 +5678,42 @@ class GetEscalationRuleRecipientArgs:
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> Optional[_builtins.str]:
+    def id(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The ID of the Opsgenie Escalation.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: Optional[_builtins.str]):
+    def id(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "id", value)
 
     @_builtins.property
     @pulumi.getter
-    def type(self) -> Optional[_builtins.str]:
+    def type(self) -> pulumi.Input[Optional[_builtins.str]]:
         return pulumi.get(self, "type")
 
     @type.setter
-    def type(self, value: Optional[_builtins.str]):
+    def type(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "type", value)
 
 
 class GetTeamMemberArgsDict(TypedDict):
-    id: NotRequired[_builtins.str]
+    id: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     The ID of the Opsgenie Team.
     """
-    role: NotRequired[_builtins.str]
-    username: NotRequired[_builtins.str]
+    role: NotRequired[pulumi.Input[Optional[_builtins.str]]]
+    username: NotRequired[pulumi.Input[Optional[_builtins.str]]]
 
 @pulumi.input_type
 class GetTeamMemberArgs:
     def __init__(__self__, *,
-                 id: Optional[_builtins.str] = None,
-                 role: Optional[_builtins.str] = None,
-                 username: Optional[_builtins.str] = None):
+                 id: pulumi.Input[Optional[_builtins.str]] = None,
+                 role: pulumi.Input[Optional[_builtins.str]] = None,
+                 username: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str id: The ID of the Opsgenie Team.
+        :param pulumi.Input[_builtins.str] id: The ID of the Opsgenie Team.
         """
         if id is not None:
             pulumi.set(__self__, "id", id)
@@ -5724,32 +5724,32 @@ class GetTeamMemberArgs:
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> Optional[_builtins.str]:
+    def id(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         The ID of the Opsgenie Team.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: Optional[_builtins.str]):
+    def id(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "id", value)
 
     @_builtins.property
     @pulumi.getter
-    def role(self) -> Optional[_builtins.str]:
+    def role(self) -> pulumi.Input[Optional[_builtins.str]]:
         return pulumi.get(self, "role")
 
     @role.setter
-    def role(self, value: Optional[_builtins.str]):
+    def role(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "role", value)
 
     @_builtins.property
     @pulumi.getter
-    def username(self) -> Optional[_builtins.str]:
+    def username(self) -> pulumi.Input[Optional[_builtins.str]]:
         return pulumi.get(self, "username")
 
     @username.setter
-    def username(self, value: Optional[_builtins.str]):
+    def username(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "username", value)
 
 
