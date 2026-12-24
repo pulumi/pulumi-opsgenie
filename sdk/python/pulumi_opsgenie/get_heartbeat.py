@@ -211,15 +211,15 @@ def get_heartbeat(alert_message: Optional[_builtins.str] = None,
         interval_unit=pulumi.get(__ret__, 'interval_unit'),
         name=pulumi.get(__ret__, 'name'),
         owner_team_id=pulumi.get(__ret__, 'owner_team_id'))
-def get_heartbeat_output(alert_message: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                         alert_priority: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                         alert_tags: pulumi.Input[Optional[Optional[Sequence[_builtins.str]]]] = None,
-                         description: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                         enabled: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                         interval: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                         interval_unit: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_heartbeat_output(alert_message: pulumi.Input[Optional[_builtins.str]] = None,
+                         alert_priority: pulumi.Input[Optional[_builtins.str]] = None,
+                         alert_tags: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                         description: pulumi.Input[Optional[_builtins.str]] = None,
+                         enabled: pulumi.Input[Optional[_builtins.bool]] = None,
+                         interval: pulumi.Input[Optional[_builtins.int]] = None,
+                         interval_unit: pulumi.Input[Optional[_builtins.str]] = None,
                          name: pulumi.Input[Optional[_builtins.str]] = None,
-                         owner_team_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                         owner_team_id: pulumi.Input[Optional[_builtins.str]] = None,
                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetHeartbeatResult]:
     """
     Manages existing heartbeat within Opsgenie.

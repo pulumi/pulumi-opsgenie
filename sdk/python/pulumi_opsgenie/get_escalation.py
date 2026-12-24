@@ -149,11 +149,11 @@ def get_escalation(description: Optional[_builtins.str] = None,
         owner_team_id=pulumi.get(__ret__, 'owner_team_id'),
         repeats=pulumi.get(__ret__, 'repeats'),
         rules=pulumi.get(__ret__, 'rules'))
-def get_escalation_output(description: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_escalation_output(description: pulumi.Input[Optional[_builtins.str]] = None,
                           name: pulumi.Input[Optional[_builtins.str]] = None,
-                          owner_team_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                          repeats: pulumi.Input[Optional[Optional[Sequence[Union['GetEscalationRepeatArgs', 'GetEscalationRepeatArgsDict', 'outputs.GetEscalationRepeatResult']]]]] = None,
-                          rules: pulumi.Input[Optional[Optional[Sequence[Union['GetEscalationRuleArgs', 'GetEscalationRuleArgsDict', 'outputs.GetEscalationRuleResult']]]]] = None,
+                          owner_team_id: pulumi.Input[Optional[_builtins.str]] = None,
+                          repeats: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetEscalationRepeatArgs', 'GetEscalationRepeatArgsDict', 'outputs.GetEscalationRepeatResult']]]]] = None,
+                          rules: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetEscalationRuleArgs', 'GetEscalationRuleArgsDict', 'outputs.GetEscalationRuleResult']]]]] = None,
                           opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetEscalationResult]:
     """
     Manages an Escalation within Opsgenie.

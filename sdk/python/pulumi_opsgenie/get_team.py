@@ -113,8 +113,8 @@ def get_team(description: Optional[_builtins.str] = None,
         id=pulumi.get(__ret__, 'id'),
         members=pulumi.get(__ret__, 'members'),
         name=pulumi.get(__ret__, 'name'))
-def get_team_output(description: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                    members: pulumi.Input[Optional[Optional[Sequence[Union['GetTeamMemberArgs', 'GetTeamMemberArgsDict', 'outputs.GetTeamMemberResult']]]]] = None,
+def get_team_output(description: pulumi.Input[Optional[_builtins.str]] = None,
+                    members: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetTeamMemberArgs', 'GetTeamMemberArgsDict', 'outputs.GetTeamMemberResult']]]]] = None,
                     name: pulumi.Input[Optional[_builtins.str]] = None,
                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetTeamResult]:
     """
